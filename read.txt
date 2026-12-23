@@ -1,0 +1,41 @@
+sustav mapa i dokumenata
+
+mape - binarna lista
+    sortiranje abecedno
+    klasicna navigacija i komande
+        md - kreacija mape
+        cdKid
+        cdParent
+        dir - ispis
+        mL - kreacija dokumenta (spada u dokumente)
+
+dokumenti - razlicite liste
+    root nije dio liste nego samo pokazuje na prvi element preko njega se pristupa listi
+        svaka lista ima svoj root
+    vezane (dvostruko i jednostruko)
+    cirkularne
+    mL
+        odabir vrste
+        odabir ulaznih podataka
+            (pokusat dinamicki) 
+            (u slucaju da neide kreirat da prima 4 string 4 int 2 double)-kreirat svaku varijaciju
+        root spremanje "vrste podataka" (npr u root IME PREZIME GOD)
+        prva varijabla u svakoj listi jest ime liste (svaki clan iste liste ima isto ime)
+    
+
+pokusat omogucit zapravo kreaciju formata (moram provjeriti hardware i software razlike)
+
+free-ovi
+    funkcija za free doc
+    funkcija za free root-ova
+    funkcija za free mapa
+
+ideja je jos u razradi, 
+treba progledati mogucnosti citanja sa dokumenta, 
+dodatnih funkcija za manipulaciju dokumenata
+itd.
+
+
+odradeno:
+    dokumenti strukture
+    mape strukture
